@@ -4,25 +4,40 @@ import LinkCard from '@/components/LinkCard.vue'
 const profile = ref({
   name: 'Rodolfo Roman',
   slogan: 'Full Stack Developer and Teacher',
-  avater:
-  'https://api.dicebear.com/9.x/bottts-neutral/svg?scale=100'
+  avatar:
+  'https://ui-avatars.com/api/?name=Rodolfo+Roman&background=0D9488&color=fff&size=256'
 })
 
 </script>
 
 <template>
   <main class="flex min-h-screen flex-col items-center px-4 py-8">
-    <!--Profile Header-->>
+    <!--Profile Header-->
     <div class="mb-8 flex flex-col items-center text-center">
-      <div class="mb-4 h-24 w-24 overflow rounded-full border-4 boarder-green-400 shadow-lg shodow-green-500/20">
-      <img 
-      :src="profile,avatar" 
-      :alt="profile.name"
-      class="h-full w-full object-cover"
-      />
+      <div class="mb-4 h-24 w-24 overflow-hidden rounded-full border-4 border-green-400 shadow-lg shadow-green-500/20">
+        <img
+          :src="profile.avatar"
+          :alt="profile.name"
+          class="h-full w-full object-cover"
+        />
       </div>
-      <h1 class ="font-display mb-2 text-2xl font-bold text-white"> {{profile.name}} </h1>
-      <p class="max-w-xs text-gray-300 sm:text-lg">{{ profile.slogan }}</p>
-      </div>
+      <h1 class="font-display mb-2 text-2xl font-bold text-white">👋 {{ profile.name }}</h1>
+      <p class="max-w-xs text-gray-300 sm:text-lg">{{ profile.slogan }} ✨</p>
+    </div>
+
+      <!--Link List-->
+      <div class="flex w-full max-w-md flex-col gap-4">
+        <LinkCard 
+        v-for="x of [1,2,3]" 
+        :key="x"
+        />
+        </div>
+
+        <!--Navigate to Info-->
+        <RouterLink to="/info" 
+        class="mt-8 text-sm text-gray-400 underline-offset-4 hover:underline-offset-4 transition-colors duration-200 hover:text-green-400 hover:underline">
+          About Me!
+        </RouterLink>
+        
   </main>
 </template>
