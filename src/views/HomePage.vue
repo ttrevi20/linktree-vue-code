@@ -2,8 +2,8 @@
 import { ref } from 'vue'
 import LinkCard from '@/components/LinkCard.vue'
 const profile = ref({
-  name: 'Rodolfo Roman',
-  slogan: 'Full Stack Developer and Teacher',
+  name: 'Tamisha Trevino',
+  slogan: 'Tech Support and Student',
   avatar:
   'https://ui-avatars.com/api/?name=Rodolfo+Roman&background=0D9488&color=fff&size=256'
 })
