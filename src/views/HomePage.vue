@@ -5,7 +5,7 @@ const profile = ref({
   name: 'Tamisha Trevino',
   slogan: 'Tech Support and Student',
   avatar:
-  'https://ui-avatars.com/api/?name=Rodolfo+Roman&background=0D9488&color=fff&size=256'
+  'https://ui-avatars.com/api/?name=Tamisha+Trevino&background=0D9488&color=fff&size=256'
 })
 
 </script>
