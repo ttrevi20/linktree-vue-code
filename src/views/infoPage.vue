@@ -38,8 +38,8 @@ import { ref } from 'vue'
                 </div>
 
                   <div>
-                  <h1 class="mb-1 font-display text-2xl font-bold text-blue-300">{{ bio.name }}</h1>
-                  <p class="text-sm text-purple-200">📍{{ bio.location }}</p>
+                  <h1 class="mb-1 font-display text-2xl font-bold text-purple-300">{{ bio.name }}</h1>
+                  <p class="text-sm text-rose-200">📍{{ bio.location }}</p>
                 
                   </div>
 
