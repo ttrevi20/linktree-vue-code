@@ -27,6 +27,13 @@ const profile = ref({
       url: 'https://expense-splitter-vue.5500.workers.dev/',
       icon: 'receipt',
       description: 'Need to split you Check with Friends',
+    },
+    {
+      id: 4,
+      title: 'Anime Roulette Machine',
+      url: 'https://anime-roulette-machine.5500.workers.dev/',
+      icon: 'roulette',
+      description: 'Check out my Anime spinner to find random animes to watch',
     }
   ]
 })
